@@ -1,5 +1,10 @@
 # User Acceptance Test
 
+## termを検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. `lookup all node`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`のtermにuriが入ること
+
 ## ノードを削除
 1. グラフ上のエッジのついたノードをクリックする
 1. deleteボタンをクリック
