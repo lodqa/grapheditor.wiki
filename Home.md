@@ -1,6 +1,6 @@
 # User Acceptance Test
 
-## ノードをenterキー作成
+## ノードをenterキーで作成
 1. ラベルを入力する
 1. enterキーを押す
 1. グラフにノードが追加されること
