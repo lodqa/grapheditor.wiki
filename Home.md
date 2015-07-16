@@ -1,5 +1,12 @@
 # User Acceptance Test
 
+## 全ノードのtermを検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
 ## ノードを削除
 1. エッジを選択する
 1. テーブル上のノードの`delete`ボタンを押す
@@ -46,13 +53,6 @@
 1. `+`ボタンを入力する
 1. グラフにノードが追加されること
 1. テーブルにノードが追加されること
-
-## 全ノードのtermを検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. `lookup all node`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ## ノードのtermを検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
