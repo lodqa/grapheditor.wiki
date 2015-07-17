@@ -1,13 +1,14 @@
 # User Acceptance Test
 
 ## ノードのtermを検索
+### `lookup`ボタン
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
 1. ノードのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-## ノードのtermをenterキーで検索
+### enterキーで検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
 1. ノードのtermにuriが入ること
@@ -15,6 +16,7 @@
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ## ノードのtermを追加
+### `lookup`ボタン
 1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
 1. termが入力した値で追加されること
 1. チェックボックスにチェックが入っていること
@@ -22,7 +24,7 @@
 1. テーブル上のノードの`lookup`ボタンを押す
 1. 追加したtermが消えること
 
-## ノードのtermをenterキーで追加
+### enterキー
 1. ノードのtermの空のinputに値を入れてenterキーを押す
 1. termが入力した値で追加されること
 1. フォーカスがinputから移動しないこと
