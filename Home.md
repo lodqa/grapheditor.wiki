@@ -1,4 +1,18 @@
 # User Acceptance Test
+## 全ノードのtermを検索して全ノードを削除
+### 背景
+to be written
+
+### 手段
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+1. テーブル上のノードの`delete all node`ボタンを押す
+1. グラフから全ノードと全エッジが消えること
+1. テーブルから全ノードが消えること
+
 ## ノードを全削除
 1. テーブル上のノードの`delete all node`ボタンを押す
 1. グラフから全ノードと全エッジが消えること
