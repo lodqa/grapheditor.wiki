@@ -1,7 +1,8 @@
 # User Acceptance Test
 ## 全ノードのtermを検索して全ノードを削除
 ### 背景
-to be written
+1. ractiveは２つ目以降のノードに２つ以上のtermがある時、全ノードを削除した時にtermの変更イベントをあげる
+1. 実際にはノードは削除済みであるため、ノードの情報が取得できない
 
 ### 手段
 1. `npm run stub`コマンドを実行してstub serverを起動する
