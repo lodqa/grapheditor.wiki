@@ -1,4 +1,19 @@
 # User Acceptance Test
+## 初期表示
+1. 次のノードが表示されていること
+ - `genes`
+ - `alzheimer disease`
+ - `bing`
+ - `bang`
+ - `bong`
+ - `song`
+1. 次のエッジが表示されていること
+ - `genes -> alzheimer disease` 
+ - `genes -> bing` 
+ - `genes -> bang` 
+ - `genes -> bong` 
+ - `bong -> song` 
+
 ## ノードを作成
 ### ノードをenterキーで作成
 1. ラベルを入力する
