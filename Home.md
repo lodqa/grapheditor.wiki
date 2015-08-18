@@ -7,12 +7,15 @@
  - `bang`
  - `bong`
  - `song`
+1. 次のノードがfocusされていること
+ - `alzheimer disease`
 1. 次のエッジが表示されていること
  - `genes -> alzheimer disease` 
  - `genes -> bing` 
  - `genes -> bang` 
  - `genes -> bong` 
  - `bong -> song` 
+
 
 ## ノードを作成
 ### ノードをenterキーで作成
