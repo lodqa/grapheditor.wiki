@@ -1,4 +1,26 @@
 # User Acceptance Test
+## ノードのtermを検索
+### `lookup`ボタン
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### enterキーで検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+## 全ノードのtermを検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
 ## エッジを削除
 ### DeleteEdgeからエッジを削除
 1. グラフ上のエッジをクリックする
@@ -187,28 +209,6 @@
 1. termの右の削除ボタンを押す
 1. テーブル上のtermが消えること
 1. mappings(一番下に非表示で存在しているjson)のtermが消えること
-
-## ノードのtermを検索
-### `lookup`ボタン
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### enterキーで検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-## 全ノードのtermを検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ## 全ノードのtermを検索して全ノードを削除
 ### 背景
