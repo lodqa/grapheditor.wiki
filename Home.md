@@ -172,23 +172,6 @@
 1. グラフ上のエッジが強調されていないこと
 1. 入力欄がinputNodeになること
 
-## 初期表示
-1. 次のノードが表示されていること
- - `genes`
- - `alzheimer disease`
- - `bing`
- - `bang`
- - `bong`
- - `song`
-1. 次のノードがfocusされていること
- - `alzheimer disease`
-1. 次のエッジが表示されていること
- - `genes -> alzheimer disease` 
- - `genes -> bing` 
- - `genes -> bang` 
- - `genes -> bong` 
- - `bong -> song` 
-
 ## ノード作成のバリデーション
 1. ラベルに文字を入力する
 1. `+`ボタンが有効になること
@@ -330,6 +313,23 @@
 
 ----
 # 毎回はやらないテスト
+
+## 初期表示
+1. 次のノードが表示されていること
+ - `genes`
+ - `alzheimer disease`
+ - `bing`
+ - `bang`
+ - `bong`
+ - `song`
+1. 次のノードがfocusされていること
+ - `alzheimer disease`
+1. 次のエッジが表示されていること
+ - `genes -> alzheimer disease` 
+ - `genes -> bing` 
+ - `genes -> bang` 
+ - `genes -> bong` 
+ - `bong -> song` 
 
 ## ノードを作成
 ### ノードをenterキーで作成
