@@ -1,4 +1,14 @@
 # User Acceptance Test
+
+## Safari対応
+### 背景
+1. SafariはElement.closestに対応していません
+
+### 手段
+1. Safariで開く
+1. ノードテーブルをホバーする
+1. エラーが出ないこと
+
 ## ノードのtermを追加
 ### `+`ボタン
 1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
