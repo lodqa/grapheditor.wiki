@@ -9,7 +9,7 @@
 1. `test/lookupErrorTest.html`を開く
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上の`lookup all node`ボタンをクリックする
-1. 開発コンソメに`lookup result is empty. http://localhost:9292/testURLtoReturnNull`という警告が表示されること
+1. 開発コンソールに`lookup result is empty. http://localhost:9292/testURLtoReturnNull`という警告が表示されること
 
 ## ノードのtermを検索
 ### `lookup`ボタン
