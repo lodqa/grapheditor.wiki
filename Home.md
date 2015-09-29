@@ -1,5 +1,38 @@
 # User Acceptance Test
 
+## term検索でnullが返ってきてもエラーを起こさない
+### 背景
+1. Server APIの開発中に、nullが返ってくることがあった。
+1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
+
+### 手段
+1. `test/lookupErrorTest.html`を開く
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. 開発コンソメに`lookup result is empty. http://localhost:9292/testURLtoReturnNull`という警告が表示されること
+
+## ノードのtermを検索
+### `lookup`ボタン
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### enterキーで検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+## 全ノードのtermを検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
 ## Safari対応
 ### 背景
 1. SafariはElement.closestに対応していません
@@ -110,28 +143,6 @@
 1. focusを選んだノードの上のノードを削除する
 1. focusを選んだノードのラジオボタンが選択されたままでいること
 1. pgp(グラフの下に非表示で存在しているjson)のfocusに選択したノードのidが変わっていないこと
-
-## ノードのtermを検索
-### `lookup`ボタン
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### enterキーで検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-## 全ノードのtermを検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ## 既存のエッジを付け替えてループバックエッジを作ると消える
 ### 背景
