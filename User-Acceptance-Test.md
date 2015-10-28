@@ -26,7 +26,22 @@
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-## 全ノードのtermを検索
+## エッジのtermを検索
+### `lookup`ボタン
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のエッジ（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### enterキーで検索
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+## 全ノードとエッジのtermを検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上の`lookup all node`ボタンをクリックする
 1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
