@@ -3,7 +3,7 @@
 ## termを検索
 ### 全textのtermを検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上の`find term of all nodes`ボタンをクリックする
+1. テーブル上の`find term of all`ボタンをクリックする
 1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
