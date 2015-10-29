@@ -1,16 +1,5 @@
 # User Acceptance Test
 
-## term検索でnullが返ってきてもエラーを起こさない
-### 背景
-1. Server APIの開発中に、nullが返ってくることがあった。
-1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
-
-### 手段
-1. `test/lookupErrorTest.html`を開く
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. エラーが起きないこと
-
 ## termを検索
 ### 全textのtermを検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
@@ -46,6 +35,17 @@
 1. エッジのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### term検索でnullが返ってきてもエラーを起こさない
+#### 背景
+1. Server APIの開発中に、nullが返ってくることがあった。
+1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
+
+#### 手段
+1. `test/lookupErrorTest.html`を開く
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. エラーが起きないこと
 
 ----
 # 毎回はやらないテスト
