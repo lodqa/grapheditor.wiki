@@ -41,7 +41,6 @@
 
 #### 手段
 1. `test/lookupErrorTest.html`を開く
-1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上の`lookup all node`ボタンをクリックする
 1. エラーが起きないこと
 
