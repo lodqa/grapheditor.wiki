@@ -11,45 +11,44 @@
 1. テーブル上の`lookup all node`ボタンをクリックする
 1. エラーが起きないこと
 
-## ノードのtermを検索
-### `lookup`ボタン
+## termを検索
+### 全textのtermを検索
 1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
+1. テーブル上の`find term of all nodes`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードの`find term`ボタン
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
 1. ノードのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-### enterキーで検索
+### ノードのテキスト入力欄でenterキー
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
 1. ノードのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-----
-# 毎回はやらないテスト
-
-## エッジのtermを検索
-### `lookup`ボタン
+### エッジの`find term`ボタン
 1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のエッジ（`genes`か`alzheimer disease`か`bing`）の`lookup`ボタンを押す
+1. テーブル上のエッジ（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
 1. エッジのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-### enterキーで検索
+### エッジのテキスト入力欄でenterキー
 1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
 1. エッジのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
-## 全ノードとエッジのtermを検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+----
+# 毎回はやらないテスト
 
 ## Safari対応
 ### 背景
