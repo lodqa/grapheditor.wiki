@@ -6,7 +6,7 @@
 
 ### 全textのtermを検索
 1. テーブル上の`find term of all`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
+1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
