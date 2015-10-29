@@ -1,37 +1,35 @@
 # User Acceptance Test
 
 ## termを検索
+### 事前準備
+1. `npm run stub`コマンドを実行してstubサーバーを起動する
+
 ### 全textのtermを検索
-1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上の`find term of all`ボタンをクリックする
 1. テーブルの`genes`と`alzheimer disease`と`bing`のtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ### ノードの`find term`ボタン
-1. `npm run stub`コマンドを実行してstub serverを起動する
 1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
 1. ノードのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ### ノードのテキスト入力欄でenterキー
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
 1. ノードのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ### エッジの`find term`ボタン
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のエッジ（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
+1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
 1. エッジのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
 
 ### エッジのテキスト入力欄でenterキー
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`）に変更しenterキーを押す
+1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
 1. エッジのtermにuriが入ること
 1. チェックボックスにチェックが入っていること
 1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
