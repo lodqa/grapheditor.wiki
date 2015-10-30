@@ -1,5 +1,40 @@
 # User Acceptance Test
 
+## Safari対応
+### 背景
+1. SafariはElement.closestに対応していません
+1. テーブルのtr取得にElement.closestを使っています
+1. [Element.closest](https://github.com/jonathantneal/closest)を使って対応しています
+
+### 手段
+1. Safariで開く
+1. ノードテーブルをホバーする
+1. エラーが出ないこと
+
+## ノードのtermを追加
+### `+`ボタン
+1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
+1. termが入力した値で追加されること
+1. フォーカスがinputから移動しないこと
+
+### enterキー
+1. ノードのtermの空のinputに値を入れてenterキーを押す
+1. termが入力した値で追加されること
+1. フォーカスがinputから移動しないこと
+
+### 既存のterm欄でenterキーを押してもtermが追加されないこと
+1. ノードのtermの空のinputに値を入れてenterキーを押す
+1. 追加されたtermでenterキーを押す
+1. termが追加されないこと
+
+### termの追加後、`lookup`ボタンで元に戻る
+1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
+1. termが入力した値で追加されること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+1. テーブル上のノードの`lookup`ボタンを押す
+1. 追加したtermが消えること
+
 ## termを検索
 ### 事前準備
 1. `npm run stub`コマンドを実行してstubサーバーを起動する
@@ -46,39 +81,6 @@
 
 ----
 # 毎回はやらないテスト
-
-## Safari対応
-### 背景
-1. SafariはElement.closestに対応していません
-
-### 手段
-1. Safariで開く
-1. ノードテーブルをホバーする
-1. エラーが出ないこと
-
-## ノードのtermを追加
-### `+`ボタン
-1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
-1. termが入力した値で追加されること
-1. フォーカスがinputから移動しないこと
-
-### enterキー
-1. ノードのtermの空のinputに値を入れてenterキーを押す
-1. termが入力した値で追加されること
-1. フォーカスがinputから移動しないこと
-
-### 既存のterm欄でenterキーを押してもtermが追加されないこと
-1. ノードのtermの空のinputに値を入れてenterキーを押す
-1. 追加されたtermでenterキーを押す
-1. termが追加されないこと
-
-### termの追加後、`lookup`ボタンで元に戻る
-1. ノードのtermの空のinputに値を入れて`+`ボタンを押す
-1. termが入力した値で追加されること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-1. テーブル上のノードの`lookup`ボタンを押す
-1. 追加したtermが消えること
 
 ## 初期表示0件で、グラフをクリックする
 ### 背景
