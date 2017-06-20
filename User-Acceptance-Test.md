@@ -1,5 +1,17 @@
 # User Acceptance Test
 
+## Safari対応
+### 背景
+1. Safari 8 以前はElement.closestに対応していませんでした
+1. テーブルのtr取得にElement.closestを使っています
+1. [Element.closest](https://github.com/jonathantneal/closest)を使って対応していました
+1. Safari 9 でElement.closestに対応したため、polyfilを削除しました
+
+### 手段
+1. Safariで開く
+1. ノードテーブルをホバーする
+1. エラーが出ないこと
+
 ## エッジを作成
 ### エッジを手動作成
 1. ノードのエンドポイト(オレンジの四角)を他のノードにD&Dする
@@ -78,17 +90,6 @@
 1. グラフが空であること
 1. 空のグラフをクリックする
 1. エラーが起きないこと
-
-## Safari対応
-### 背景
-1. SafariはElement.closestに対応していません
-1. テーブルのtr取得にElement.closestを使っています
-1. [Element.closest](https://github.com/jonathantneal/closest)を使って対応しています
-
-### 手段
-1. Safariで開く
-1. ノードテーブルをホバーする
-1. エラーが出ないこと
 
 ## termを追加
 ### ノードの`+`ボタン
@@ -312,11 +313,11 @@
 1. 次のノードがfocusされていること
  - `alzheimer disease`
 1. 次のエッジが表示されていること
- - `genes -> alzheimer disease` 
- - `genes -> bing` 
- - `genes -> bang` 
- - `genes -> bong` 
- - `bong -> song` 
+ - `genes -> alzheimer disease`
+ - `genes -> bing`
+ - `genes -> bang`
+ - `genes -> bong`
+ - `bong -> song`
 
 ## ノードを作成
 ### ノードをenterキーで作成
@@ -474,4 +475,3 @@
 1. focusを選んだノードを削除する
 1. focusを選んだノードのラジオボタンが選択されたままでいること
 1. pgp(グラフの下に非表示で存在しているjson)のfocusに選択したノードのidが設定されていること(idの値は変わります)
-
