@@ -28,7 +28,7 @@
 1. フォーカスがinput要素から移動しないこと
 
 ### 既存のterm欄でenterキーを押してもtermが追加されないこと
-1. テーブル上のノードのtermの空のinput要素に値を入れてenterキーを押す
+1. テーブル上のノードのtermの空でないinput要素に値を入れてenterキーを押す
 1. 追加されたtermでenterキーを押す
 1. termが追加されないこと
 1. エッジのtermの空のinput要素に値を入れてenterキーを押す
