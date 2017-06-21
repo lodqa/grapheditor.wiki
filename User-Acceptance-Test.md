@@ -40,9 +40,10 @@
 1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
 
 #### 手段
+1. `npm run stub`コマンドを実行してstub serverを起動する
 1. `test/lookupErrorTest.html`を開く
 1. テーブル上の`lookup all node`ボタンをクリックする
-1. エラーが起きないこと
+1. JavaScirptのErrorが起きないこと
 
 ## Deleteキーで要素を削除（しない）
 ### 背景
