@@ -1,5 +1,70 @@
 # User Acceptance Test
 
+## termを検索
+### 事前準備
+1. `npm run stub`コマンドを実行してstubサーバーを起動する
+
+### 全textのtermを検索
+1. テーブル上の`find term of all`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードの`find term`ボタン
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードのテキスト入力欄でenterキー
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジの`find term`ボタン
+1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジのテキスト入力欄でenterキー
+1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### term検索でnullが返ってきてもエラーを起こさない
+#### 背景
+1. Server APIの開発中に、nullが返ってくることがあった。
+1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
+
+#### 手段
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. `test/lookupErrorTest.html`を開く
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. JavaScirptのErrorが起きないこと
+
+## Deleteキーで要素を削除（しない）
+### 背景
+- ノード選択中に、Node Editorの入力文字をDeleteキーで消すとノードが消えてしまう
+- Node Editorの編集時に、ノード選択を解除するとchainとstarが無意味になる
+- 使い分けがしにくいため、0.1.3でDeleteキーでの要素削除を無効化
+
+### 手段
+#### ノード
+1. ノードを選択する
+1. Deleteキー（Macの場合はFnキーと一緒に）押す
+1. グラフからノードが消えないこと
+1. グラフからノードについたエッジが消えないこと
+1. テーブルからノードが消えないこと
+1. テーブルからノードについたエッジが消えないこと
+
+#### エッジ
+1. エッジを選択する
+1. Deleteキー（Macの場合はFnキーと一緒に）押す
+1. グラフからエッジが消えないこと
+
 ## エッジをendpoint（黒丸）をクリックして選択
 ### 手段
 1. グラフ上のエッジのendpoint（黒丸）をクリックする
@@ -206,71 +271,6 @@
 1. termが入力した値で追加されること
 1. テーブル上のノードの`lookup`ボタンを押す
 1. 追加したtermが消えて、検索結果で上書きされること
-
-## termを検索
-### 事前準備
-1. `npm run stub`コマンドを実行してstubサーバーを起動する
-
-### 全textのtermを検索
-1. テーブル上の`find term of all`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードの`find term`ボタン
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードのテキスト入力欄でenterキー
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジの`find term`ボタン
-1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジのテキスト入力欄でenterキー
-1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### term検索でnullが返ってきてもエラーを起こさない
-#### 背景
-1. Server APIの開発中に、nullが返ってくることがあった。
-1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
-
-#### 手段
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. `test/lookupErrorTest.html`を開く
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. JavaScirptのErrorが起きないこと
-
-## Deleteキーで要素を削除（しない）
-### 背景
-- ノード選択中に、Node Editorの入力文字をDeleteキーで消すとノードが消えてしまう
-- Node Editorの編集時に、ノード選択を解除するとchainとstarが無意味になる
-- 使い分けがしにくいため、0.1.3でDeleteキーでの要素削除を無効化
-
-### 手段
-#### ノード
-1. ノードを選択する
-1. Deleteキー（Macの場合はFnキーと一緒に）押す
-1. グラフからノードが消えないこと
-1. グラフからノードについたエッジが消えないこと
-1. テーブルからノードが消えないこと
-1. テーブルからノードについたエッジが消えないこと
-
-#### エッジ
-1. エッジを選択する
-1. Deleteキー（Macの場合はFnキーと一緒に）押す
-1. グラフからエッジが消えないこと
 
 ## ノード作成のバリデーション
 1. ラベルに文字を入力する
