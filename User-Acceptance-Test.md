@@ -135,50 +135,9 @@
 - Node Editorの編集時に、ノード選択を解除するとchainとstarが無意味になる
 - 使い分けがしにくいため、0.1.3でDeleteキーでの要素削除を無効化
 
-## termを検索
-### 事前準備
-1. `npm run stub`コマンドを実行してstubサーバーを起動する
 
-### 全textのtermを検索
-1. テーブル上の`find term of all`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードの`find term`ボタン
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードのテキストのinput要素でenterキー
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジの`find term`ボタン
-1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジのテキストのinput要素でenterキー
-1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### term検索でnullが返ってきてもエラーを起こさない
-#### 背景
-1. Server APIの開発中に、nullが返ってくることがあった。
-1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
-
-#### 手段
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. `test/lookupErrorTest.html`を開く
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. JavaScirptのErrorが起きないこと
+----
+# 明日やるテスト
 
 ## エッジをendpoint（黒丸）をクリックして選択
 ### 手段
@@ -293,26 +252,10 @@
 1. グラフ上のエッジが消えないこと
 1. pgp(グラフの下に非表示で存在しているjson)の変更したエッジが更新されること
 
-## pgp上のノードのidの形式がtと数字であること
-### 初期表示
-1. 初期表示時のpgpのノードのidがtと数字であること
-1. 初期表示時のpgpのfocusのidがtと数字であること
-1. 初期表示時のpgpのエッジのobjectとsubjectがtと数字であること
-
-### 手動で追加した要素
-1. ノードを追加する
-1. pgp上の追加したノードのidがtと数字であること
-1. エッジを追加する
-1. pgp上の追加したエッジのidがtと数字であること
-1. focusを変更する
-1. pgpのfocusのidがtと数字であること
-
 
 
 ----
-# 毎回はやらないテスト
-
-
+# 明後日以降にやるテスト
 
 
 ## 初期表示0件で、グラフをクリックする
@@ -598,3 +541,65 @@
 ### 背景
 1. ractiveは２つ目以降のノードに２つ以上のtermがある時、全ノードを削除した時にtermの変更イベントをあげる
 1. 実際にはノードは削除済みであるため、ノードの情報が取得できない
+
+----
+# 毎回はやらないテスト
+
+## termを検索
+### 事前準備
+1. `npm run stub`コマンドを実行してstubサーバーを起動する
+
+### 全textのtermを検索
+1. テーブル上の`find term of all`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードの`find term`ボタン
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードのテキストのinput要素でenterキー
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジの`find term`ボタン
+1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジのテキストのinput要素でenterキー
+1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### term検索でnullが返ってきてもエラーを起こさない
+#### 背景
+1. Server APIの開発中に、nullが返ってくることがあった。
+1. その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
+
+#### 手段
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. `test/lookupErrorTest.html`を開く
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. JavaScirptのErrorが起きないこと
+
+## pgp上のノードのidの形式がtと数字であること
+### 初期表示
+1. 初期表示時のpgpのノードのidがtと数字であること
+1. 初期表示時のpgpのfocusのidがtと数字であること
+1. 初期表示時のpgpのエッジのobjectとsubjectがtと数字であること
+
+### 手動で追加した要素
+1. ノードを追加する
+1. pgp上の追加したノードのidがtと数字であること
+1. エッジを追加する
+1. pgp上の追加したエッジのidがtと数字であること
+1. focusを変更する
+1. pgpのfocusのidがtと数字であること
