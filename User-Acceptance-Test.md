@@ -1,8 +1,8 @@
 # User Acceptance Test
 
-## 右上のAdd node without edgeボタンでノードを作成
+## 右上のAdd Empty Nodeボタンでノードを作成
 ### 手段
-1. 右上の`Add node without edge`ボタンをクリックする
+1. 右上の`Add Empty Node`ボタンをクリックする
 1. グラフにノードが追加されること
 1. テーブルにノードが追加されること
 1. ノードの文字がないこと
