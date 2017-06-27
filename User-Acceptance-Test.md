@@ -113,7 +113,7 @@
 1. グラフのノードに編集用input要素が表示されること
 1. グラフの幅が編集用input要素に合わせて広がること
 1. 編集用input要素の値が元のテキストとテーブルと同じであること
-1. 編集用input要素の値を2文字以上変更する
+1. 編集用input要素の値を1文字以上変更する
 1. テーブル上のノードのテキストも変更されること
 
 #### ノードのテキストクリックでノードを編集モードに
@@ -277,18 +277,6 @@
 1. focusを選んだノード以外のノードを削除する
 1. focusを選んだノードのラジオボタンが選択されたままでいること
 1. pgp(グラフの下に非表示で存在しているjson)のfocusに選択したノードのidが設定されていること(idの値は変わります)
-
-## Safari対応
-### 背景
-1. Safari 8 以前はElement.closestに対応していませんでした
-1. テーブルのtr取得にElement.closestを使っています
-1. [Element.closest](https://github.com/jonathantneal/closest)を使って対応していました
-1. Safari 9 でElement.closestに対応したため、polyfilを削除しました
-
-### 手段
-1. Safariで開く
-1. ノードテーブルをホバーする
-1. エラーが出ないこと
 
 ## エッジのテキスト
 ### エッジのテキスト編集
@@ -648,3 +636,15 @@
 1. pgp上の追加したエッジのidがtと数字であること
 1. focusを変更する
 1. pgpのfocusのidがtと数字であること
+
+## Safari対応
+### 背景
+1. Safari 8 以前はElement.closestに対応していませんでした
+1. テーブルのtr取得にElement.closestを使っています
+1. [Element.closest](https://github.com/jonathantneal/closest)を使って対応していました
+1. Safari 9 でElement.closestに対応したため、polyfilを削除しました
+
+### 手段
+1. Safariで開く
+1. ノードテーブルをホバーする
+1. エラーが出ないこと
