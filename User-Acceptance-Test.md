@@ -1,6 +1,6 @@
 # User Acceptance Test
 
-## Deleteキーで要素を削除したりしなかったり
+## Deleteキーで選択要素を削除
 ### 手段
 #### ノード
 1. ノードを選択する
