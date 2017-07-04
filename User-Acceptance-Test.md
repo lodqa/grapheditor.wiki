@@ -113,7 +113,7 @@
 - ノード選択中に、グラフ外のinput要素でDeleteキーで消すとノードが消えてしまう
 - Node Editor（input要素を持つ）での編集時に、ノード選択を解除するとchainとstarが無意味になる
 - 使い分けがしにくいため、0.1.3でDeleteキーでの要素削除を無効化
-- v0.7.0でNode Editorを廃止し、ノード選択時にinput要素をblurして、ノード選択中のDeleteキーイベントは必ず削除用であることにした
+- v0.7.0でNode Editorを廃止し、ノード選択時にinput要素をblur（通常のHTMLはmouse downするだけで他のinput要素のfocusを外すが、jsPlumbのノードはmouse downイベントを止める）して、ノード選択中のDeleteキーイベントは必ず削除用であることにした
 
 ## ホバー
 ### エッジのホバー
