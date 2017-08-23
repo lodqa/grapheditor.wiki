@@ -1,5 +1,52 @@
 # User Acceptance Test
 
+## termを検索
+### 事前準備
+1. `npm run stub`コマンドを実行してstubサーバーを起動する
+
+### 全textのtermを検索
+1. テーブル上の`find term of all`ボタンをクリックする
+1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードの`find term`ボタン
+1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### ノードのテキストのinput要素でenterキー
+1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. ノードのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジの`find term`ボタン
+1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### エッジのテキストのinput要素でenterキー
+1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
+1. エッジのtermにuriが入ること
+1. チェックボックスにチェックが入っていること
+1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
+
+### term検索でnullが返ってきてもエラーを起こさない
+#### 手段
+1. `npm run stub`コマンドを実行してstub serverを起動する
+1. `test/lookupErrorTest.html`を開く
+1. テーブル上の`lookup all node`ボタンをクリックする
+1. テーブルの上に`Dictionary lookup error!`が表示されること
+1. JavaScirptのErrorが起きないこと
+
+#### 背景
+- Server APIの開発中に、nullが返ってくることがあった。
+- その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
+- v0.7.5でエラーメッセージを修正
+
 ## エッジのテキスト
 ### テーブルからエッジのテキスト編集
 1. テーブル上のエッジのテキストを1文字以上変更する
@@ -902,51 +949,6 @@
 
 ----
 # 毎回はやらないテスト
-
-## termを検索
-### 事前準備
-1. `npm run stub`コマンドを実行してstubサーバーを起動する
-
-### 全textのtermを検索
-1. テーブル上の`find term of all`ボタンをクリックする
-1. テーブルの`genes`と`alzheimer disease`と`bing`と`hoge`のtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードの`find term`ボタン
-1. テーブル上のノード（`genes`か`alzheimer disease`か`bing`）の`find term`ボタンを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### ノードのテキストのinput要素でenterキー
-1. テーブル上のノード名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. ノードのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジの`find term`ボタン
-1. テーブル上のエッジ（`hoge`）の`find term`ボタンを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### エッジのテキストのinput要素でenterキー
-1. テーブル上のエッジ名を（`genes`か`alzheimer disease`か`bing`か`hope`）に変更しenterキーを押す
-1. エッジのtermにuriが入ること
-1. チェックボックスにチェックが入っていること
-1. mappings(一番下に非表示で存在しているjson)にtermの値が表示されること
-
-### term検索でnullが返ってきてもエラーを起こさない
-#### 背景
-- Server APIの開発中に、nullが返ってくることがあった。
-- その時にNaitiveの例外が出て、問題切り分けにに時間がかかった。
-
-#### 手段
-1. `npm run stub`コマンドを実行してstub serverを起動する
-1. `test/lookupErrorTest.html`を開く
-1. テーブル上の`lookup all node`ボタンをクリックする
-1. JavaScirptのErrorが起きないこと
 
 ## pgp上のノードのidの形式がtと数字であること
 ### 初期表示
